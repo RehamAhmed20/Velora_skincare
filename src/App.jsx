@@ -1,7 +1,7 @@
 import "./App.css";
 
 const BRAND = "Velora";
-const WHATSAPP = "201000000000"; 
+const WHATSAPP = "201000000000";
 const INSTAGRAM = "https://instagram.com/your_brand";
 
 const PRODUCTS = [
@@ -10,21 +10,21 @@ const PRODUCTS = [
     name: "Hydrating Moisturizer Cream",
     desc: "كريم مرطب بزبدة الشيا، بيغذي البشرة ويسيبها ناعمة وهادية طول اليوم. 50 مل",
     price: 280,
-    image: "/images/m.jpeg",
+    image: `${import.meta.env.BASE_URL}images/m.jpeg`,
   },
   {
     id: 2,
     name: "Glow Serum",
     desc: "سيروم بالهيالورونيك وفيتامين C، بيرطب البشرة ويدّيها إشراقة ونضارة. 30 مل",
     price: 350,
-    image: "/images/s.jpeg",
+    image: `${import.meta.env.BASE_URL}images/s.jpeg`,
   },
   {
     id: 3,
     name: "Hydrating Toner",
     desc: "تونر خفيف بخلاصة الشاي الأخضر والحمضيات، بينعش البشرة ويجهزها لباقي الروتين. 200 مل",
     price: 120,
-    image: "/images/t.jpeg",
+    image: `${import.meta.env.BASE_URL}images/t.jpeg`,
   },
 ];
 
